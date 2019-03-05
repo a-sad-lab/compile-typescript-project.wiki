@@ -1,1 +1,1 @@
-Welcome to the compile-typescript-project wiki!
+# 编译 typescript 项目
